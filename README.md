@@ -20,8 +20,8 @@
 | Paket | Keunggulan Utama | Harga Mulai |
 | :--- | :--- | :--- |
 | **Basic** | Landing Page Kilat & Responsif | Rp 1.000.000 |
-| **Standard** | Company Profile Instansi/Sekolah | Rp 2.000.000 |
-| **Advanced** | Custom Smart System & Automasi | Rp 3.000.000 |
+| **Standard** | Company Profile Instansi/Sekolah | Rp 4.000.000 |
+| **Advanced** | Custom Smart System & Automasi | Rp 5.500.000 |
 
 ---
 
